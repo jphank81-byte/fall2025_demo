@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - Study Group Platform</title>
+</head>
+<body>
+    <h1>Create Account</h1>
+    <form method="POST" action="RegisterServlet">
+        <label>First Name:</label>
+        <input type="text" name="first_name" required><br><br>
+        
+        <label>Last Name:</label>
+        <input type="text" name="last_name" required><br><br>
+        
+        <label>Email:</label>
+        <input type="email" name="email" required><br><br>
+        
+        <label>Phone:</label>
+        <input type="text" name="phone"><br><br>
+        
+        <h3>Academic Profile</h3>
+
+		<label>Current Courses (select all that apply):</label><br>
+		<input type="checkbox" name="courses" value="CS101"> CS101 - Intro to Programming<br>
+		<input type="checkbox" name="courses" value="CS201"> CS201 - Data Structures<br>
+		<input type="checkbox" name="courses" value="CS301"> CS301 - Algorithms<br>
+		<input type="checkbox" name="courses" value="MATH150"> MATH150 - Calculus<br>
+		<input type="checkbox" name="courses" value="PHYS210"> PHYS210 - Physics<br><br>
+
+		<label>Preferred Study Times:</label><br>
+		<input type="checkbox" name="study_times" value="morning"> Morning (8am-12pm)<br>
+		<input type="checkbox" name="study_times" value="afternoon"> Afternoon (12pm-5pm)<br>
+		<input type="checkbox" name="study_times" value="evening"> Evening (5pm-9pm)<br>
+		<input type="checkbox" name="study_times" value="night"> Night (9pm-12am)<br><br>
+
+		<label>Learning Style:</label>
+		<select name="learning_style" required>
+		    <option value="">Select your learning style</option>
+    		<option value="visual">Visual Learner</option>
+    		<option value="auditory">Auditory Learner</option>
+    		<option value="kinesthetic">Hands-on Learner</option>
+    		<option value="mixed">Mixed Style</option>
+		</select><br><br>
+
+		<label>Study Group Size Preference:</label>
+		<select name="group_size" required>
+    		<option value="">Select preference</option>
+    		<option value="small">Small (2-3 people)</option>
+    		<option value="medium">Medium (4-6 people)</option>
+    		<option value="large">Large (7+ people)</option>
+		</select><br><br>
+		
+		<label>Google Account (optional):</label>
+		<input type="email" name="google_account" placeholder="your-gmail@gmail.com"><br><br>
+
+		<input type="checkbox" name="terms" required>
+		<label>I agree to the Terms of Service</label><br><br>
+        
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
